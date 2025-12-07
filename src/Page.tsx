@@ -1,15 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import classes from "./Home.module.css";
-
-type Post = {
-  id: number;
-  title: string;
-  thumbnailUrl: string;
-  createdAt: string;
-  categories: string[];
-  content: string;
-}
+import { Post } from "./types";
 
 export default function Page() {
   const [post, setPost] = useState<Post | null>(null)
